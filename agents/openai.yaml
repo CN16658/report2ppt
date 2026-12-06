@@ -1,0 +1,3 @@
+interface:
+  display_name: "report2PPT"
+  short_description: "从项目报告提炼并评审汇报大纲，按受众和模板逐页制作可编辑幻灯片"
