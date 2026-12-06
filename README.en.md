@@ -23,3 +23,7 @@ Equations use PowerPoint’s editable Office Math format (OMML) by default. If a
 The Python environment that builds the deck needs `python-pptx`, `lxml`, and `Pillow`. Matplotlib handles plots and equation images. For editable equations, the converter tries Pandoc first, then latex2mathml with the stylesheet from a local Office installation. A bundled converter handles common fractions, scripts, and matrices. MathType is optional.
 
 Editing a native equation and saving the result have been tested in PowerPoint on Windows. For the workflow and defaults, see the [skill instructions](SKILL.md), [figure and equation guide](references/figures-and-layout.md), and [layout guide](references/ppt-visual-copy-style.md).
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).

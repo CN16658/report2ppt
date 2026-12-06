@@ -23,3 +23,7 @@ report2PPT 是一个把论文和项目报告整理成 PowerPoint 汇报的 Codex
 制作 PPTX 的 Python 环境需要 `python-pptx`、`lxml` 和 `Pillow`。Matplotlib 用于绘图和公式图片渲染。原生公式转换优先使用 Pandoc，也可以使用 latex2mathml 和本机 Office 的转换样式表。常见分式、上下标和矩阵有包内转换器，MathType 为可选工具。
 
 目前已在 Windows PowerPoint 中验证过原生公式的编辑与另存。需要了解具体行为或调整默认设置时，可查阅[技能主文件](SKILL.md)、[配图与公式规则](references/figures-and-layout.md)和[排版规范](references/ppt-visual-copy-style.md)。
+
+## 许可证
+
+本项目采用 [MIT 许可证](LICENSE)。
